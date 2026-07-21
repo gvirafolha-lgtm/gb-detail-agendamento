@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>GB DETAIL | Agendamento</title>
+<style>
+:root{--bg:#08090b;--card:#111318;--card2:#17191f;--line:#292d35;--text:#f5f5f5;--muted:#9da3ad;--accent:#d7ff3f;--accent2:#b9df2b}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,Arial,sans-serif;background:radial-gradient(circle at top right,#1e2520 0,#08090b 38%);color:var(--text)}
+.container{max-width:1100px;margin:auto;padding:24px}.hero{display:flex;justify-content:space-between;align-items:center;padding:28px 0 35px}.brand{display:flex;align-items:center;gap:13px}.logo{width:52px;height:52px;border-radius:14px;background:var(--accent);color:#08090b;display:grid;place-items:center;font-weight:900;font-size:18px}.brand h1{font-size:26px;margin:0;letter-spacing:1px}.brand p{margin:3px 0 0;color:var(--muted);font-size:13px}.badge{border:1px solid var(--line);color:var(--muted);padding:9px 14px;border-radius:99px;font-size:12px}
+.main{display:grid;grid-template-columns:1.05fr .95fr;gap:22px}.card{background:rgba(17,19,24,.94);border:1px solid var(--line);border-radius:22px;padding:24px;box-shadow:0 15px 40px #0005}.card h2{margin:0 0 7px;font-size:23px}.sub{color:var(--muted);font-size:14px;margin:0 0 22px}.section-title{font-size:12px;text-transform:uppercase;letter-spacing:1.5px;color:var(--muted);margin:24px 0 11px}
+.services{display:grid;grid-template-columns:1fr 1fr;gap:10px}.service{border:1px solid var(--line);background:var(--card2);padding:14px;border-radius:13px;cursor:pointer;transition:.2s}.service:hover{border-color:#5e672c}.service.selected{border-color:var(--accent);background:#1c2410}.service strong{display:block;font-size:14px}.service span{font-size:12px;color:var(--muted)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.field label{display:block;font-size:12px;color:var(--muted);margin-bottom:6px}.field input,.field select{width:100%;padding:13px;border-radius:11px;border:1px solid var(--line);background:#0c0e12;color:var(--text);outline:none}.field input:focus,.field select:focus{border-color:var(--accent)}
+.calendar{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.day{padding:11px 4px;text-align:center;border:1px solid var(--line);border-radius:12px;background:var(--card2);cursor:pointer}.day small{display:block;color:var(--muted);font-size:10px}.day strong{display:block;margin-top:4px}.day.selected{border-color:var(--accent);background:#1c2410;color:var(--accent)}
+.times{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.time{padding:10px 5px;text-align:center;border:1px solid var(--line);border-radius:10px;background:var(--card2);cursor:pointer;font-size:13px}.time.selected{background:var(--accent);color:#08090b;border-color:var(--accent);font-weight:800}.time.disabled{opacity:.35;cursor:not-allowed;text-decoration:line-through}
+button{width:100%;margin-top:22px;padding:15px;border:0;border-radius:13px;background:var(--accent);color:#08090b;font-weight:900;font-size:15px;cursor:pointer}button:hover{background:var(--accent2)}.summary{position:sticky;top:20px}.summary-box{background:#0c0e12;border:1px solid var(--line);border-radius:16px;padding:18px}.summary-row{display:flex;justify-content:space-between;gap:15px;padding:12px 0;border-bottom:1px solid var(--line);font-size:14px}.summary-row:last-child{border-bottom:0}.summary-row span:first-child{color:var(--muted)}.notice{margin-top:14px;color:var(--muted);font-size:12px;line-height:1.5}.success{display:none;margin-top:15px;background:#17250d;border:1px solid #506c1d;color:#dfff8b;border-radius:13px;padding:15px;font-size:14px}.footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 0}
+@media(max-width:780px){.main{grid-template-columns:1fr}.summary{position:static}.hero{align-items:flex-start;gap:15px}.badge{display:none}.services{grid-template-columns:1fr}.times{grid-template-columns:repeat(3,1fr)}}
+</style>
+</head>
+<body>
+<div class="container">
+<header class="hero"><div class="brand"><div class="logo">GB</div><div><h1>GB DETAIL</h1><p>Estética automotiva & cuidados para o seu veículo</p></div></div><div class="badge">SEG — SEX · 08:00 — 16:00</div></header>
+<main class="main">
+<section class="card">
+<h2>Agende seu serviço</h2><p class="sub">Escolha o serviço, o melhor dia e horário para você.</p>
+<div class="section-title">1. Escolha o serviço</div>
+<div class="services" id="services"></div>
+<div class="section-title">2. Seus dados</div>
+<div class="form-grid"><div class="field"><label>Nome completo</label><input id="name" placeholder="Seu nome" /></div><div class="field"><label>WhatsApp</label><input id="phone" placeholder="(75) 99999-9999" /></div><div class="field"><label>Modelo do veículo</label><input id="car" placeholder="Ex.: Honda Civic" /></div><div class="field"><label>Placa (opcional)</label><input id="plate" placeholder="ABC-1D23" /></div></div>
+<div class="section-title">3. Escolha o dia</div><div class="calendar" id="days"></div>
+<div class="section-title">4. Escolha o horário</div><div class="times" id="times"></div>
+<button onclick="confirmBooking()">CONFIRMAR AGENDAMENTO</button><div class="success" id="success"></div>
+</section>
+<aside class="card summary"><h2>Resumo</h2><p class="sub">Confira os detalhes do seu agendamento.</p><div class="summary-box"><div class="summary-row"><span>Serviço</span><strong id="sumService">—</strong></div><div class="summary-row"><span>Cliente</span><strong id="sumName">—</strong></div><div class="summary-row"><span>Veículo</span><strong id="sumCar">—</strong></div><div class="summary-row"><span>Data</span><strong id="sumDate">—</strong></div><div class="summary-row"><span>Horário</span><strong id="sumTime">—</strong></div></div><p class="notice">⏱️ Os atendimentos são realizados de segunda a sexta, das 08:00 às 16:00. O horário escolhido fica reservado para o serviço selecionado.</p></aside>
+</main><footer class="footer">© 2026 GB DETAIL · Seu carro merece esse cuidado.</footer>
+</div>
+<script>
+const services=['Lavagem simples','Lavagem detalhada','Polimento','Troca de kit','Troca de óleo','Revitalização de plástico','Troca de freios','Lubrificação de cabos'];
+const times=['08:00','09:00','10:00','11:00','12:00','13:00','14:00','15:00','16:00'];
+let selectedService='',selectedDate='',selectedTime='';
+const $=id=>document.getElementById(id);
+function renderServices(){ $('services').innerHTML=services.map((s,i)=>`<div class="service" data-service="${s}" onclick="selectService('${s}')"><strong>${s}</strong><span>Agendar serviço</span></div>`).join('') }
+function selectService(s){selectedService=s;document.querySelectorAll('.service').forEach(x=>x.classList.toggle('selected',x.dataset.service===s));$('sumService').textContent=s}
+function renderDays(){let now=new Date();let days=[];for(let i=0;i<14;i++){let d=new Date(now);d.setDate(now.getDate()+i);let day=d.getDay();if(day>=1&&day<=5)days.push(d);if(days.length===5)break} $('days').innerHTML=days.map(d=>{let iso=d.toISOString().slice(0,10);let name=d.toLocaleDateString('pt-BR',{weekday:'short'}).replace('.','');let num=d.getDate();return `<div class="day" data-date="${iso}" onclick="selectDate('${iso}',this)"><small>${name.toUpperCase()}</small><strong>${num}</strong></div>`}).join('')}
+function selectDate(date,el){selectedDate=date;document.querySelectorAll('.day').forEach(x=>x.classList.remove('selected'));el.classList.add('selected');let d=new Date(date+'T12:00:00');$('sumDate').textContent=d.toLocaleDateString('pt-BR',{weekday:'long',day:'2-digit',month:'2-digit'});renderTimes()}
+function renderTimes(){let booked=JSON.parse(localStorage.getItem('gb_detail_bookings')||'[]');let used=booked.filter(b=>b.date===selectedDate).map(b=>b.time);$('times').innerHTML=times.map(t=>{let disabled=used.includes(t);return `<div class="time ${disabled?'disabled':''}" onclick="${disabled?'':'selectTime(\''+t+'\',this)'}">${t}</div>`}).join('')}
+function selectTime(t,el){selectedTime=t;document.querySelectorAll('.time').forEach(x=>x.classList.remove('selected'));el.classList.add('selected');$('sumTime').textContent=t}
+$('name').addEventListener('input',e=>$('sumName').textContent=e.target.value||'—');$('car').addEventListener('input',e=>$('sumCar').textContent=e.target.value||'—');
+function confirmBooking(){let name=$('name').value.trim(),phone=$('phone').value.trim(),car=$('car').value.trim();if(!selectedService||!name||!phone||!car||!selectedDate||!selectedTime){alert('Preencha seus dados e escolha serviço, dia e horário.');return}let booking={service:selectedService,name,phone,car,plate:$('plate').value.trim(),date:selectedDate,time:selectedTime};let bookings=JSON.parse(localStorage.getItem('gb_detail_bookings')||'[]');bookings.push(booking);localStorage.setItem('gb_detail_bookings',JSON.stringify(bookings));$('success').style.display='block';$('success').innerHTML=`✅ <strong>Agendamento confirmado!</strong><br>${name}, seu horário para <strong>${selectedService}</strong> foi reservado para ${$('sumDate').textContent} às ${selectedTime}.`;const mensagem=`Olá! Novo agendamento na GB DETAIL.%0A%0ACliente: ${name}%0AWhatsApp: ${phone}%0AVeículo: ${car}%0AServiço: ${selectedService}%0AData: ${$('sumDate').textContent}%0AHorário: ${selectedTime}`;window.open(`https://wa.me/5575991327914?text=${mensagem}`,'_blank');renderTimes()}
+renderServices();renderDays();
+</script>
+</body>
+</html>

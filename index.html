@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GB DETAIL | Agendamento</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand"><span>GB</span> DETAIL</div>
+    <a href="#agendamento" class="header-btn">Agendar agora</a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="badge">ESTÉTICA AUTOMOTIVA</div>
+        <h1>Seu carro merece<br><strong>um cuidado de verdade.</strong></h1>
+        <p>Agende seu serviço na GB DETAIL de forma rápida, simples e segura.</p>
+        <a href="#agendamento" class="primary-btn">Fazer agendamento <span>→</span></a>
+      </div>
+      <div class="hero-mark">GB<span>DETAIL</span></div>
+    </section>
+
+    <section class="services-section">
+      <div class="section-heading">
+        <span class="eyebrow">NOSSOS SERVIÇOS</span>
+        <h2>Escolha o cuidado ideal<br>para o seu veículo.</h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card"><div class="service-icon">01</div><h3>Lavagem simples</h3><p>Limpeza essencial e cuidado externo.</p></div>
+        <div class="service-card"><div class="service-icon">02</div><h3>Lavagem detalhada</h3><p>Higienização com atenção a cada detalhe.</p></div>
+        <div class="service-card"><div class="service-icon">03</div><h3>Polimento</h3><p>Mais brilho e acabamento para a pintura.</p></div>
+        <div class="service-card"><div class="service-icon">04</div><h3>Troca de kit</h3><p>Serviço com agilidade e confiança.</p></div>
+        <div class="service-card"><div class="service-icon">05</div><h3>Troca de óleo</h3><p>Manutenção essencial para o seu carro.</p></div>
+        <div class="service-card"><div class="service-icon">06</div><h3>Revitalização de plástico</h3><p>Recupere o visual dos plásticos.</p></div>
+        <div class="service-card"><div class="service-icon">07</div><h3>Troca de freios</h3><p>Segurança e manutenção para o seu veículo.</p></div>
+        <div class="service-card"><div class="service-icon">08</div><h3>Lubrificação de cabos</h3><p>Funcionamento mais suave e eficiente.</p></div>
+      </div>
+    </section>
+
+    <section id="agendamento" class="booking-section">
+      <div class="booking-intro">
+        <span class="eyebrow">AGENDE SEU SERVIÇO</span>
+        <h2>Reserve seu horário<br><strong>na GB DETAIL.</strong></h2>
+        <p>Atendimento de segunda a sexta, das 8h às 16h.</p>
+        <div class="hours-box">
+          <div class="clock">◷</div>
+          <div><strong>Horário de atendimento</strong><br><span>Segunda a sexta · 08:00 às 16:00</span></div>
+        </div>
+      </div>
+
+      <form id="bookingForm" class="booking-form">
+        <div class="form-title">Preencha seus dados</div>
+
+        <label for="name">Seu nome</label>
+        <input id="name" type="text" placeholder="Digite seu nome" required>
+
+        <label for="service">Serviço</label>
+        <select id="service" required>
+          <option value="">Selecione um serviço</option>
+          <option>Lavagem simples</option>
+          <option>Lavagem detalhada</option>
+          <option>Polimento</option>
+          <option>Troca de kit</option>
+          <option>Troca de óleo</option>
+          <option>Revitalização de plástico</option>
+          <option>Troca de freios</option>
+          <option>Lubrificação de cabos</option>
+        </select>
+
+        <div class="form-row">
+          <div>
+            <label for="date">Data</label>
+            <input id="date" type="date" required>
+          </div>
+          <div>
+            <label for="time">Horário</label>
+            <select id="time" required>
+              <option value="">Selecione</option>
+            </select>
+          </div>
+        </div>
+
+        <label>Forma de pagamento</label>
+        <div class="payment-options">
+          <label class="payment"><input type="radio" name="payment" value="Pix" required><span>Pix</span></label>
+          <label class="payment"><input type="radio" name="payment" value="Cartão"><span>Cartão</span></label>
+          <label class="payment"><input type="radio" name="payment" value="Dinheiro"><span>Dinheiro</span></label>
+        </div>
+
+        <button class="primary-btn full" type="submit">Confirmar agendamento <span>→</span></button>
+        <p class="form-note">Ao confirmar, você será direcionado para enviar a confirmação pelo WhatsApp da GB DETAIL.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <div class="brand"><span>GB</span> DETAIL</div>
+    <p>© 2026 GB DETAIL · Estética Automotiva</p>
+  </footer>
+
+  <div id="toast" class="toast"></div>
+  <script src="script.js"></script>
+</body>
+</html>

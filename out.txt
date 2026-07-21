@@ -1,0 +1,1140 @@
+info.flowersoft.theotown.theotown 1.12.74a (11274) Linux 5.15.178-android13-8-00006-g0c6055fd2d8b-ab13363910
+Stats: 16383mts, 8cores, 512mb
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+Stats: 16383mts, 8cores, 512mb
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+AdInit success
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+Station update for $ts_native_bus00 took 0ms
+Station update for $ts_native_passengertrain00 took 0ms
+Station update for $ts_native_freighttrain00 took 0ms
+Station update for $ts_native_elevatedtrain00 took 0ms
+Station update for $ts_native_metro00 took 0ms
+Station update for $ts_native_monorail00 took 0ms
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+Station update for $ts_native_bus00 took 10ms
+Station update for $ts_native_bus00 took 0ms
+Station update for $ts_native_bus00 took 13ms
+Station update for $ts_native_bus00 took 0ms
+Station update for $ts_native_bus00 took 0ms
+Station update for $ts_native_bus00 took 0ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 0ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 0ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 0ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 0ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 0ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_metro00 took 0ms
+Station update for $ts_native_metro00 took 0ms
+Station update for $ts_native_metro00 took 0ms
+Station update for $ts_native_metro00 took 1ms
+Station update for $ts_native_metro00 took 0ms
+Station update for $ts_native_metro00 took 73ms
+Station update for $ts_native_metro00 took 2ms
+Station update for $ts_native_metro00 took 12ms
+Station update for $ts_native_metro00 took 1ms
+Station update for $ts_native_metro00 took 1ms
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+Station update for $ts_native_metro00 took 6ms
+adId: c88222a2-a81c-420f-955a-111c0189d6b6, adUnitId: amkl4mik95lu1qas, adUnitName: Rewarded, adSize: null, adFormat: rewarded_video, placementName: DefaultRewardedVideo, auctionId: 7a01d581-81aa-11f1-9c31-a782522976ea_249517027, country: BR, ab: N/A, segmentName: , adNetwork: admob, instanceName: Bidding, instanceId: ca-app-pub-7938342441046245/5147914775, revenue: 0.003599, precision: CPM, encryptedCPM: , creativeId: fc5ZapL2KrKdoPMP2dSJqQ4
+adId: c88222a2-a81c-420f-955a-111c0189d6b6, adUnitId: amkl4mik95lu1qas, adUnitName: Rewarded, adSize: null, adFormat: rewarded_video, placementName: DefaultRewardedVideo, auctionId: 7a01d581-81aa-11f1-9c31-a782522976ea_249517027, country: BR, ab: N/A, segmentName: , adNetwork: admob, instanceName: Bidding, instanceId: ca-app-pub-7938342441046245/5147914775, revenue: 0.003599, precision: CPM, encryptedCPM: , creativeId: fc5ZapL2KrKdoPMP2dSJqQ4
+adId: c88222a2-a81c-420f-955a-111c0189d6b6, adUnitId: amkl4mik95lu1qas, adUnitName: Rewarded, adSize: null, adFormat: rewarded_video, placementName: DefaultRewardedVideo, auctionId: c8de47b0-81aa-11f1-88b1-9988b9094223_1586711465, country: BR, ab: N/A, segmentName: , adNetwork: admob, instanceName: Bidding, instanceId: ca-app-pub-7938342441046245/5147914775, revenue: 0.003599, precision: CPM, encryptedCPM: , creativeId: As9ZavQ9r7edug-4_NvABg
+adId: c88222a2-a81c-420f-955a-111c0189d6b6, adUnitId: amkl4mik95lu1qas, adUnitName: Rewarded, adSize: null, adFormat: rewarded_video, placementName: DefaultRewardedVideo, auctionId: c8de47b0-81aa-11f1-88b1-9988b9094223_1586711465, country: BR, ab: N/A, segmentName: , adNetwork: admob, instanceName: Bidding, instanceId: ca-app-pub-7938342441046245/5147914775, revenue: 0.003599, precision: CPM, encryptedCPM: , creativeId: As9ZavQ9r7edug-4_NvABg
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+Station update for $ts_native_bus00 took 1ms
+Station update for $ts_native_passengertrain00 took 0ms
+Station update for $ts_native_freighttrain00 took 0ms
+Station update for $ts_native_elevatedtrain00 took 0ms
+Station update for $ts_native_metro00 took 0ms
+Station update for $ts_native_monorail00 took 0ms
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
+javax.net.ssl.SSLHandshakeException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.SSLUtils.toSSLHandshakeException(SSLUtils.java:369)
+	at com.android.org.conscrypt.ConscryptEngine.convertException(ConscryptEngine.java:1041)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:991)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:776)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:647)
+	at com.android.org.conscrypt.ConscryptEngine.unwrap(ConscryptEngine.java:612)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.processDataFromSocket(ConscryptEngineSocket.java:928)
+	at com.android.org.conscrypt.ConscryptEngineSocket$SSLInputStream.-$$Nest$mprocessDataFromSocket(ConscryptEngineSocket.java:0)
+	at com.android.org.conscrypt.ConscryptEngineSocket.doHandshake(ConscryptEngineSocket.java:243)
+	at com.android.org.conscrypt.ConscryptEngineSocket.startHandshake(ConscryptEngineSocket.java:225)
+	at com.android.okhttp.internal.io.RealConnection.connectTls(RealConnection.java:196)
+	at com.android.okhttp.internal.io.RealConnection.connectSocket(RealConnection.java:153)
+	at com.android.okhttp.internal.io.RealConnection.connect(RealConnection.java:116)
+	at com.android.okhttp.internal.http.StreamAllocation.findConnection(StreamAllocation.java:186)
+	at com.android.okhttp.internal.http.StreamAllocation.findHealthyConnection(StreamAllocation.java:128)
+	at com.android.okhttp.internal.http.StreamAllocation.newStream(StreamAllocation.java:97)
+	at com.android.okhttp.internal.http.HttpEngine.connect(HttpEngine.java:289)
+	at com.android.okhttp.internal.http.HttpEngine.sendRequest(HttpEngine.java:232)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.execute(HttpURLConnectionImpl.java:465)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getResponse(HttpURLConnectionImpl.java:411)
+	at com.android.okhttp.internal.huc.HttpURLConnectionImpl.getInputStream(HttpURLConnectionImpl.java:248)
+	at com.android.okhttp.internal.huc.DelegatingHttpsURLConnection.getInputStream(DelegatingHttpsURLConnection.java:211)
+	at com.android.okhttp.internal.huc.HttpsURLConnectionImpl.getInputStream(HttpsURLConnectionImpl.java:30)
+	at info.flowersoft.theotown.store.ManagedPluginsController$9.run(ManagedPluginsController.java:1105)
+Caused by: java.security.cert.CertificateException: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1566)
+	at com.android.org.conscrypt.NativeCrypto.ENGINE_SSL_read_direct(Native Method)
+	at com.android.org.conscrypt.NativeSsl.readDirectByteBuffer(NativeSsl.java:685)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextDataDirect(ConscryptEngine.java:997)
+	at com.android.org.conscrypt.ConscryptEngine.readPlaintextData(ConscryptEngine.java:981)
+	... 21 more
+Caused by: java.lang.RuntimeException: java.lang.reflect.InvocationTargetException
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:293)
+	at com.android.org.conscrypt.Platform.checkServerTrusted(Platform.java:340)
+	at com.android.org.conscrypt.ConscryptEngine.verifyCertificateChain(ConscryptEngine.java:1558)
+	... 25 more
+Caused by: java.lang.reflect.InvocationTargetException
+	at java.lang.reflect.Method.invoke(Native Method)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.tryCheckServerTrusted(SSLConnectionSetup.kt:91)
+	at info.flowersoft.theotown.SSLConnectionSetup$CompositeX509TrustManager.checkServerTrusted(SSLConnectionSetup.kt:77)
+	at java.lang.reflect.Method.invoke(Native Method)
+	at com.android.org.conscrypt.Platform.checkTrusted(Platform.java:286)
+	... 27 more
+Caused by: java.security.cert.CertificateException: Unacceptable certificate: EMAILADDRESS=support@fortinet.com, CN=FortiGate CA, OU=Certificate Authority, O=Fortinet, L=Sunnyvale, ST=California, C=US
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:640)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrusted(TrustManagerImpl.java:532)
+	at com.android.org.conscrypt.TrustManagerImpl.checkServerTrusted(TrustManagerImpl.java:343)
+	at android.security.net.config.NetworkSecurityTrustManager.checkServerTrusted(NetworkSecurityTrustManager.java:113)
+	at android.security.net.config.RootTrustManager.checkServerTrusted(RootTrustManager.java:134)
+	... 32 more
+Caused by: java.security.cert.CertificateException: Signature uses an insecure hash function: 1.2.840.113549.1.1.5
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkSignatureAlgorithm(ChainStrengthAnalyzer.java:109)
+	at com.android.org.conscrypt.ChainStrengthAnalyzer.checkCert(ChainStrengthAnalyzer.java:73)
+	at com.android.org.conscrypt.TrustManagerImpl.checkTrustedRecursive(TrustManagerImpl.java:636)
+	... 36 more
